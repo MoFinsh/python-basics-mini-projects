@@ -17,7 +17,7 @@ The goal of this repo is to show my **progress with Python basics** before movin
 
 ## Repository Structure
 
----
+```
 python-basics-mini-projects/
   ├── 01-todo-list-cli/
   │     ├── todo_list.py
